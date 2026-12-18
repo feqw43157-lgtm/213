@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="mana" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#37e6c3"/>
+      <stop offset="1" stop-color="#8b5cff"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4d8d"/>
+      <stop offset="1" stop-color="#8b5cff"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#b9b4d6"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="700" fill="#05060f"/>
+  <text x="60" y="70" fill="url(#title)" font-family="Arial, sans-serif" font-size="42" font-weight="700">Arcane Origins</text>
+  <text x="60" y="105" fill="#b9b4d6" font-family="Arial, sans-serif" font-size="20">Minecraft 1.21.1 NeoForge — обзор системы маны</text>
+
+  <rect x="60" y="150" width="300" height="180" rx="20" fill="#111228" stroke="#8b5cff" stroke-width="2"/>
+  <text x="90" y="195" fill="#f8f7ff" font-family="Arial, sans-serif" font-size="26" font-weight="700">Игрок</text>
+  <text x="90" y="230" fill="#b9b4d6" font-family="Arial, sans-serif" font-size="18">Мана сохраняется в данных игрока</text>
+  <rect x="90" y="255" width="240" height="24" rx="12" fill="#241b3a"/>
+  <rect x="90" y="255" width="168" height="24" rx="12" fill="url(#mana)"/>
+  <text x="90" y="305" fill="#37e6c3" font-family="Arial, sans-serif" font-size="18">0–100 маны</text>
+
+  <rect x="450" y="140" width="300" height="130" rx="20" fill="#111228" stroke="#ff4d8d" stroke-width="2"/>
+  <text x="480" y="185" fill="#f8f7ff" font-family="Arial, sans-serif" font-size="24" font-weight="700">Арканный жезл</text>
+  <text x="480" y="220" fill="#b9b4d6" font-family="Arial, sans-serif" font-size="18">Выстреливает огненный шар</text>
+  <text x="480" y="250" fill="#ff4d8d" font-family="Arial, sans-serif" font-size="18">Стоимость: 10 маны</text>
+
+  <rect x="450" y="320" width="300" height="130" rx="20" fill="#111228" stroke="#37e6c3" stroke-width="2"/>
+  <text x="480" y="365" fill="#f8f7ff" font-family="Arial, sans-serif" font-size="24" font-weight="700">Руна мороза</text>
+  <text x="480" y="400" fill="#b9b4d6" font-family="Arial, sans-serif" font-size="18">Замедление врагов в радиусе</text>
+  <text x="480" y="430" fill="#37e6c3" font-family="Arial, sans-serif" font-size="18">Стоимость: 15 маны</text>
+
+  <rect x="840" y="150" width="300" height="130" rx="20" fill="#111228" stroke="#ffcc00" stroke-width="2"/>
+  <text x="870" y="195" fill="#f8f7ff" font-family="Arial, sans-serif" font-size="24" font-weight="700">Кристалл маны</text>
+  <text x="870" y="230" fill="#b9b4d6" font-family="Arial, sans-serif" font-size="18">Восстанавливает ману</text>
+  <text x="870" y="260" fill="#ffcc00" font-family="Arial, sans-serif" font-size="18">+25 маны</text>
+
+  <rect x="840" y="320" width="300" height="130" rx="20" fill="#111228" stroke="#8b5cff" stroke-width="2"/>
+  <text x="870" y="365" fill="#f8f7ff" font-family="Arial, sans-serif" font-size="24" font-weight="700">Блок и конфиги</text>
+  <text x="870" y="400" fill="#b9b4d6" font-family="Arial, sans-serif" font-size="18">Арканный кристалл и настройки</text>
+  <text x="870" y="430" fill="#b9b4d6" font-family="Arial, sans-serif" font-size="18">Мана, regen, costs</text>
+
+  <line x1="360" y1="240" x2="440" y2="205" stroke="#b9b4d6" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="360" y1="260" x2="440" y2="385" stroke="#b9b4d6" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="750" y1="205" x2="830" y2="215" stroke="#b9b4d6" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="750" y1="385" x2="830" y2="385" stroke="#b9b4d6" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="60" y="540" fill="#f8f7ff" font-family="Arial, sans-serif" font-size="24" font-weight="700">Как это работает</text>
+  <text x="60" y="580" fill="#b9b4d6" font-family="Arial, sans-serif" font-size="18">1. Мана регенерируется каждую секунду.</text>
+  <text x="60" y="615" fill="#b9b4d6" font-family="Arial, sans-serif" font-size="18">2. Жезл и руна тратят ману при использовании.</text>
+  <text x="60" y="650" fill="#b9b4d6" font-family="Arial, sans-serif" font-size="18">3. Кристалл маны восстанавливает запас.</text>
+</svg>
