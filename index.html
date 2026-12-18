@@ -360,6 +360,23 @@ cards.forEach((card) => {
   });
 });
 
+const downloadButton = document.getElementById('download-site');
+
+if (downloadButton) {
+  downloadButton.addEventListener('click', () => {
+    const html = '<!doctype html>\n' + document.documentElement.outerHTML;
+    const blob = new Blob([html], { type: 'text/html' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'mushoku-tensei-site.html';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    URL.revokeObjectURL(url);
+  });
+}
+
 </script>
 </head>
 <body>
@@ -386,7 +403,8 @@ cards.forEach((card) => {
           невероятную магическую силу. История о том, как начать всё заново.
         </p>
         <div class="actions">
-          <a class="btn primary" href="https://www.youtube.com/watch?v=k5VxfJpzy1Q" target="_blank" rel="noopener">
+          <button class="btn primary" id="download-site" type="button">Скачать готовый файл</button>
+          <a class="btn ghost" href="https://www.youtube.com/watch?v=k5VxfJpzy1Q" target="_blank" rel="noopener">
             Смотреть трейлер
           </a>
           <a class="btn ghost" href="#about">Подробнее</a>
