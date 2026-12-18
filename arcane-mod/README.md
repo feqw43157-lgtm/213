@@ -1,5 +1,7 @@
 # Arcane Origins
 
+![Arcane Origins overview](docs/overview.svg)
+
 Minecraft 1.21.1 NeoForge mod with a scalable magic system.
 
 ## Features
