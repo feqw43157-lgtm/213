@@ -1,0 +1,122 @@
+[
+  {
+    "file": "01-classic-beep.mp3",
+    "name": "Classic Beep",
+    "description": "Чередующиеся громкие бейпы 880/660 Hz",
+    "duration_seconds": 10
+  },
+  {
+    "file": "02-digital-radar.mp3",
+    "name": "Digital Radar",
+    "description": "Короткие цифровые импульсы 1400/1000 Hz",
+    "duration_seconds": 10
+  },
+  {
+    "file": "03-siren-sweep.mp3",
+    "name": "Siren Sweep",
+    "description": "Плавный подъём и спад сирены 500–1500 Hz",
+    "duration_seconds": 10
+  },
+  {
+    "file": "04-dual-tone.mp3",
+    "name": "Dual Tone",
+    "description": "Чередование тонов 740/988 Hz",
+    "duration_seconds": 10
+  },
+  {
+    "file": "05-bell-chime.mp3",
+    "name": "Bell Chime",
+    "description": "Звучные колокольчики с затуханием",
+    "duration_seconds": 10
+  },
+  {
+    "file": "06-urgent-triple.mp3",
+    "name": "Urgent Triple",
+    "description": "Три быстрых импульса с паузой",
+    "duration_seconds": 10
+  },
+  {
+    "file": "07-mechanical-clock.mp3",
+    "name": "Mechanical Clock",
+    "description": "Механические щелчки и ping-сигналы",
+    "duration_seconds": 10
+  },
+  {
+    "file": "08-rising-arpeggio.mp3",
+    "name": "Rising Arpeggio",
+    "description": "Восходящая арпеджио C5–E5–G5–C6",
+    "duration_seconds": 10
+  },
+  {
+    "file": "09-descending-alert.mp3",
+    "name": "Descending Alert",
+    "description": "Нисходящая тревожная мелодия",
+    "duration_seconds": 10
+  },
+  {
+    "file": "10-pulse-width.mp3",
+    "name": "Pulse Width",
+    "description": "Ритмичные импульсы 440 Hz",
+    "duration_seconds": 10
+  },
+  {
+    "file": "11-bird-chirp.mp3",
+    "name": "Bird Chirp",
+    "description": "Высокие птичьи chirp-сигналы",
+    "duration_seconds": 10
+  },
+  {
+    "file": "12-low-buzzer.mp3",
+    "name": "Low Buzzer",
+    "description": "Низкий мощный buzzer 180/220 Hz",
+    "duration_seconds": 10
+  },
+  {
+    "file": "13-bell-and-beep.mp3",
+    "name": "Bell and Beep",
+    "description": "Колокольчик с дополнительным бейпом",
+    "duration_seconds": 10
+  },
+  {
+    "file": "14-fast-morph.mp3",
+    "name": "Fast Morph",
+    "description": "Быстрое чередование 500/1500 Hz",
+    "duration_seconds": 10
+  },
+  {
+    "file": "15-musical-alarm.mp3",
+    "name": "Musical Alarm",
+    "description": "Простая тревожная мелодия",
+    "duration_seconds": 10
+  },
+  {
+    "file": "16-emergency-ping.mp3",
+    "name": "Emergency Ping",
+    "description": "Громкий ping 1568 Hz с низким импульсом",
+    "duration_seconds": 10
+  },
+  {
+    "file": "17-triple-siren.mp3",
+    "name": "Triple Siren",
+    "description": "Три слоёные сирены",
+    "duration_seconds": 10
+  },
+  {
+    "file": "18-rhythmic-chirp.mp3",
+    "name": "Rhythmic Chirp",
+    "description": "Двойной chirp и короткий импульс",
+    "duration_seconds": 10
+  },
+  {
+    "file": "19-clockwork-melody.mp3",
+    "name": "Clockwork Melody",
+    "description": "Тикающие часы и колокольный мотив",
+    "duration_seconds": 10
+  },
+  {
+    "file": "20-extreme-combo.mp3",
+    "name": "Extreme Combo",
+    "description": "Сирена, бейпы и колокольчик вместе",
+    "duration_seconds": 12
+  }
+]
